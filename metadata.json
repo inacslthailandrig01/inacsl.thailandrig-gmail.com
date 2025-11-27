@@ -1,0 +1,5 @@
+{
+  "name": "Scenario of Nursing – Auto Writing",
+  "description": "An automated nursing scenario generator based on the INACSL Thailand RIG Scenario Template V.2, powered by Gemini AI.",
+  "requestFramePermissions": []
+}
